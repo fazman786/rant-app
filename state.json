@@ -20,25 +20,86 @@
   },
   "positions": [
     {
-      "id": "mxc5miotk7k5",
+      "id": "mxcz3bojxon2",
       "symbol": "BTC",
       "direction": "BUY",
-      "entryPrice": 46570.47,
-      "quantity": 0.006431081606114278,
-      "value": 299.4984930050968,
-      "stopLoss": 46221.19147500001,
-      "takeProfit": 47618.305575,
-      "trailingStop": 46104.7653,
-      "highWaterMark": 46570.47,
+      "entryPrice": 47908.98,
+      "quantity": 0.006254935371584119,
+      "value": 299.66757361851614,
+      "stopLoss": 47549.662650000006,
+      "takeProfit": 48986.93205,
+      "trailingStop": 47429.8902,
+      "highWaterMark": 47908.98,
       "signals": [
         "EMA Cross",
         "MA Trend"
       ],
       "confluence": 2,
-      "openedAt": 1796580470045
+      "openedAt": 1796629962979
+    },
+    {
+      "id": "mxcz3bojxpcq",
+      "symbol": "ETH",
+      "direction": "BUY",
+      "entryPrice": 1490.5,
+      "quantity": 0.19502015861117794,
+      "value": 290.6775464099607,
+      "stopLoss": 1479.32125,
+      "takeProfit": 1524.0362499999999,
+      "trailingStop": 1475.595,
+      "highWaterMark": 1490.5,
+      "signals": [
+        "EMA Cross",
+        "MA Trend"
+      ],
+      "confluence": 2,
+      "openedAt": 1796629962979
     }
   ],
   "tradeLog": [
+    {
+      "type": "OPEN",
+      "symbol": "ETH",
+      "direction": "BUY",
+      "price": 1490.5,
+      "quantity": 0.19502015861117794,
+      "value": 290.6775464099607,
+      "confluence": 2,
+      "signals": [
+        "EMA Cross",
+        "MA Trend"
+      ],
+      "timestamp": 1796629962979
+    },
+    {
+      "type": "OPEN",
+      "symbol": "BTC",
+      "direction": "BUY",
+      "price": 47908.98,
+      "quantity": 0.006254935371584119,
+      "value": 299.66757361851614,
+      "confluence": 2,
+      "signals": [
+        "EMA Cross",
+        "MA Trend"
+      ],
+      "timestamp": 1796629962979
+    },
+    {
+      "type": "CLOSE",
+      "symbol": "BTC",
+      "direction": "BUY",
+      "entryPrice": 46570.47,
+      "exitPrice": 47908.98,
+      "quantity": 0.006431081606114278,
+      "value": 299.4984930050968,
+      "pnl": 8.608067040600035,
+      "pnlPct": 2.8741603853257267,
+      "reason": "take_profit",
+      "result": "WIN",
+      "duration": 49491496,
+      "timestamp": 1796629961541
+    },
     {
       "type": "CLOSE",
       "symbol": "ETH",
@@ -2929,103 +2990,59 @@
         "MACD"
       ],
       "timestamp": 1792506948733
-    },
-    {
-      "type": "CLOSE",
-      "symbol": "XRP",
-      "direction": "SELL",
-      "entryPrice": 1.2924,
-      "exitPrice": 1.3366,
-      "quantity": 224.70421012305448,
-      "value": 290.4077211630356,
-      "pnl": -9.931926087439011,
-      "pnlPct": -3.419993809965956,
-      "reason": "trailing_stop",
-      "result": "LOSS",
-      "duration": 16690333,
-      "timestamp": 1792506947555
-    },
-    {
-      "type": "CLOSE",
-      "symbol": "SOL",
-      "direction": "SELL",
-      "entryPrice": 103.82,
-      "exitPrice": 107.61,
-      "quantity": 2.8837353425241905,
-      "value": 299.38940326086146,
-      "pnl": -10.9293569481667,
-      "pnlPct": -3.6505490271624024,
-      "reason": "trailing_stop",
-      "result": "LOSS",
-      "duration": 16690334,
-      "timestamp": 1792506947555
-    },
-    {
-      "type": "OPEN",
-      "symbol": "XRP",
-      "direction": "SELL",
-      "price": 1.2924,
-      "quantity": 224.70421012305448,
-      "value": 290.4077211630356,
-      "confluence": 2,
-      "signals": [
-        "EMA Cross",
-        "MACD"
-      ],
-      "timestamp": 1792490257222
     }
   ],
   "balance": {
-    "available": 9680.812560571509,
-    "total": 9979.8761838384
+    "available": 9398.57400058873,
+    "total": 9988.919120617205
   },
   "lastScan": {
-    "timestamp": 1796602036230,
+    "timestamp": 1796629962979,
     "scannedPairs": 6,
-    "openPositions": 1,
-    "newTrades": 0,
+    "openPositions": 2,
+    "newTrades": 2,
     "closedTrades": 1,
     "aiPowered": false
   },
   "stats": {
-    "totalTrades": 100,
-    "wins": 35,
-    "losses": 65,
-    "winRate": "35.0",
-    "totalPnL": "0.66",
-    "avgWin": "11.09",
-    "avgLoss": "5.96"
+    "totalTrades": 99,
+    "wins": 36,
+    "losses": 63,
+    "winRate": "36.4",
+    "totalPnL": "30.13",
+    "avgWin": "11.02",
+    "avgLoss": "5.82"
   },
   "prices": {
     "BTC": {
-      "price": 46502.85,
-      "change24h": 7.625,
-      "volume": 25187426.7483103
+      "price": 47908.98,
+      "change24h": 9.059,
+      "volume": 28485516.3474299
     },
     "ETH": {
-      "price": 1431.88,
-      "change24h": 7.277,
-      "volume": 5135033.732612
+      "price": 1490.5,
+      "change24h": 6.567,
+      "volume": 4899955.455704
     },
     "SOL": {
-      "price": 61.2,
-      "change24h": 7.841,
-      "volume": 1559551.57088
+      "price": 61.74,
+      "change24h": 4.273,
+      "volume": 1382691.81099
     },
     "BNB": {
-      "price": 459.27,
-      "change24h": 7.593,
-      "volume": 82261.66085
+      "price": 462.21,
+      "change24h": 5.277,
+      "volume": 62667.70169
     },
     "XRP": {
-      "price": 0.7698,
-      "change24h": 4.564,
-      "volume": 1771386.09382
+      "price": 0.7919,
+      "change24h": 5.855,
+      "volume": 1926295.29127
     },
     "ADA": {
-      "price": 0.12885,
-      "change24h": 4.85,
-      "volume": 137916.619234
+      "price": 0.13046,
+      "change24h": 5.738,
+      "volume": 213017.15479
     }
   }
 }
