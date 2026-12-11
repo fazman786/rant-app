@@ -28,8 +28,8 @@
       "value": 298.0124124138989,
       "stopLoss": 47291.80820000001,
       "takeProfit": 45883.6154,
-      "trailingStop": 47409.157600000006,
-      "highWaterMark": 46939.76,
+      "trailingStop": 47194.9164,
+      "highWaterMark": 46727.64,
       "signals": [
         "MA Trend",
         "Volume"
@@ -46,8 +46,8 @@
       "value": 289.07204004148196,
       "stopLoss": 58.435,
       "takeProfit": 56.695,
-      "trailingStop": 58.58,
-      "highWaterMark": 58,
+      "trailingStop": 57.8427,
+      "highWaterMark": 57.27,
       "signals": [
         "EMA Cross",
         "MACD",
@@ -2996,14 +2996,14 @@
   ],
   "balance": {
     "available": 9346.662628007918,
-    "total": 9933.7470804633
+    "total": 9938.732114135833
   },
   "lastScan": {
-    "timestamp": 1796947152602,
+    "timestamp": 1796996310862,
     "scannedPairs": 6,
     "openPositions": 2,
-    "newTrades": 2,
-    "closedTrades": 1,
+    "newTrades": 0,
+    "closedTrades": 0,
     "aiPowered": false
   },
   "stats": {
@@ -3017,34 +3017,34 @@
   },
   "prices": {
     "BTC": {
-      "price": 46939.76,
-      "change24h": -6.957,
-      "volume": 22634521.4318037
+      "price": 46727.64,
+      "change24h": -2.988,
+      "volume": 20484768.1754703
     },
     "ETH": {
-      "price": 1449.76,
-      "change24h": -4.005,
-      "volume": 6420093.274659
+      "price": 1448.34,
+      "change24h": -1.561,
+      "volume": 8587609.281707
     },
     "SOL": {
-      "price": 58,
-      "change24h": -6.992,
-      "volume": 2118589.45114
+      "price": 57.27,
+      "change24h": -4.82,
+      "volume": 1204892.31874
     },
     "BNB": {
-      "price": 440.66,
-      "change24h": -3.694,
-      "volume": 58934.40161
+      "price": 441.86,
+      "change24h": -1.342,
+      "volume": 37512.00895
     },
     "XRP": {
-      "price": 0.7814,
-      "change24h": -4.158,
-      "volume": 1678009.30324
+      "price": 0.7737,
+      "change24h": -3.757,
+      "volume": 833477.95666
     },
     "ADA": {
-      "price": 0.12438,
-      "change24h": -4.828,
-      "volume": 157646.174914
+      "price": 0.12502,
+      "change24h": -3.459,
+      "volume": 198863.680947
     }
   }
 }
