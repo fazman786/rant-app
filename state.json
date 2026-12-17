@@ -28,8 +28,8 @@
       "value": 297.2631448674102,
       "stopLoss": 44612.210025,
       "takeProfit": 45960.689925,
-      "trailingStop": 44572.1364,
-      "highWaterMark": 45022.36,
+      "trailingStop": 45050.5143,
+      "highWaterMark": 45505.57,
       "signals": [
         "EMA Cross",
         "MACD"
@@ -46,8 +46,8 @@
       "value": 288.34525052138787,
       "stopLoss": 431.310725,
       "takeProfit": 444.347825,
-      "trailingStop": 430.22429999999997,
-      "highWaterMark": 434.57,
+      "trailingStop": 433.76849999999996,
+      "highWaterMark": 438.15,
       "signals": [
         "EMA Cross",
         "MACD"
@@ -2997,10 +2997,10 @@
   ],
   "balance": {
     "available": 9323.163100191541,
-    "total": 9908.411795916487
+    "total": 9914.825470726131
   },
   "lastScan": {
-    "timestamp": 1797500453234,
+    "timestamp": 1797523295937,
     "scannedPairs": 6,
     "openPositions": 2,
     "newTrades": 0,
@@ -3018,34 +3018,34 @@
   },
   "prices": {
     "BTC": {
-      "price": 45022.36,
-      "change24h": 2.566,
-      "volume": 18087468.5238102
+      "price": 45505.57,
+      "change24h": 6.299,
+      "volume": 17515247.791317
     },
     "ETH": {
-      "price": 1410.18,
-      "change24h": 3.203,
-      "volume": 4663475.122204
+      "price": 1464.85,
+      "change24h": 11.542,
+      "volume": 4347387.641417
     },
     "SOL": {
-      "price": 56.43,
-      "change24h": 2.117,
-      "volume": 1145261.21565
+      "price": 57.13,
+      "change24h": 6.566,
+      "volume": 1066802.55425
     },
     "BNB": {
-      "price": 433.3,
-      "change24h": 1.411,
-      "volume": 289829.60358
+      "price": 438.15,
+      "change24h": 4.778,
+      "volume": 295490.00634
     },
     "XRP": {
-      "price": 0.7584,
-      "change24h": 2.932,
-      "volume": 1160131.35488
+      "price": 0.7689,
+      "change24h": 6.836,
+      "volume": 896365.18983
     },
     "ADA": {
-      "price": 0.12687,
-      "change24h": 5.47,
-      "volume": 143666.193079
+      "price": 0.12855,
+      "change24h": 9.302,
+      "volume": 183711.3628
     }
   }
 }
