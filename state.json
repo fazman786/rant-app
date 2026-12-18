@@ -18,8 +18,73 @@
     "trailingStopPct": 1,
     "confluenceRequired": 2
   },
-  "positions": [],
+  "positions": [
+    {
+      "id": "mxtem5cij4ub",
+      "symbol": "ETH",
+      "direction": "BUY",
+      "entryPrice": 1499.68,
+      "quantity": 0.19809434147032776,
+      "value": 297.07812201622113,
+      "stopLoss": 1488.4324000000001,
+      "takeProfit": 1533.4228,
+      "trailingStop": 1484.6832,
+      "highWaterMark": 1499.68,
+      "signals": [
+        "EMA Cross",
+        "MA Trend"
+      ],
+      "confluence": 2,
+      "openedAt": 1797623494290
+    },
+    {
+      "id": "mxtem5ciy850",
+      "symbol": "XRP",
+      "direction": "BUY",
+      "entryPrice": 0.7718,
+      "quantity": 373.36846120203995,
+      "value": 288.16577835573446,
+      "stopLoss": 0.7660115000000001,
+      "takeProfit": 0.7891655,
+      "trailingStop": 0.764082,
+      "highWaterMark": 0.7718,
+      "signals": [
+        "MACD",
+        "MA Trend"
+      ],
+      "confluence": 2,
+      "openedAt": 1797623494290
+    }
+  ],
   "tradeLog": [
+    {
+      "type": "OPEN",
+      "symbol": "XRP",
+      "direction": "BUY",
+      "price": 0.7718,
+      "quantity": 373.36846120203995,
+      "value": 288.16577835573446,
+      "confluence": 2,
+      "signals": [
+        "MACD",
+        "MA Trend"
+      ],
+      "timestamp": 1797623494290
+    },
+    {
+      "type": "OPEN",
+      "symbol": "ETH",
+      "direction": "BUY",
+      "price": 1499.68,
+      "quantity": 0.19809434147032776,
+      "value": 297.07812201622113,
+      "confluence": 2,
+      "signals": [
+        "EMA Cross",
+        "MA Trend"
+      ],
+      "timestamp": 1797623494290
+    },
     {
       "type": "CLOSE",
       "symbol": "SOL",
@@ -2926,88 +2991,59 @@
         "MA Trend"
       ],
       "timestamp": 1793232780598
-    },
-    {
-      "type": "CLOSE",
-      "symbol": "SOL",
-      "direction": "SELL",
-      "entryPrice": 100.96,
-      "exitPrice": 101.99,
-      "quantity": 2.957529212243131,
-      "value": 298.5921492680665,
-      "pnl": -3.0462550886104283,
-      "pnlPct": -1.0202060221870057,
-      "reason": "trailing_stop",
-      "result": "LOSS",
-      "duration": 17721355,
-      "timestamp": 1793219462696
-    },
-    {
-      "type": "OPEN",
-      "symbol": "SOL",
-      "direction": "SELL",
-      "price": 100.96,
-      "quantity": 2.957529212243131,
-      "value": 298.5921492680665,
-      "confluence": 2,
-      "signals": [
-        "MACD",
-        "Volume"
-      ],
-      "timestamp": 1793201741341
     }
   ],
   "balance": {
-    "available": 9902.60406720737,
+    "available": 9317.360166835415,
     "total": 9902.60406720737
   },
   "lastScan": {
-    "timestamp": 1797607383340,
+    "timestamp": 1797623494290,
     "scannedPairs": 6,
-    "openPositions": 0,
-    "newTrades": 0,
+    "openPositions": 2,
+    "newTrades": 2,
     "closedTrades": 0,
     "aiPowered": false
   },
   "stats": {
-    "totalTrades": 100,
+    "totalTrades": 99,
     "wins": 34,
-    "losses": 66,
-    "winRate": "34.0",
-    "totalPnL": "-50.47",
+    "losses": 65,
+    "winRate": "34.3",
+    "totalPnL": "-47.42",
     "avgWin": "11.69",
-    "avgLoss": "6.78"
+    "avgLoss": "6.84"
   },
   "prices": {
     "BTC": {
-      "price": 45150.9,
-      "change24h": -0.523,
-      "volume": 14394424.1469101
+      "price": 45626.69,
+      "change24h": -0.617,
+      "volume": 16582918.6143257
     },
     "ETH": {
-      "price": 1473.84,
-      "change24h": 0.753,
-      "volume": 4471952.305334
+      "price": 1499.68,
+      "change24h": 0.719,
+      "volume": 4764233.126247
     },
     "SOL": {
-      "price": 55.89,
-      "change24h": -2.29,
-      "volume": 1181010.0076
+      "price": 57.75,
+      "change24h": 0,
+      "volume": 1102152.891
     },
     "BNB": {
-      "price": 437.6,
-      "change24h": -0.223,
-      "volume": 47527.06831
+      "price": 443.9,
+      "change24h": -0.16,
+      "volume": 52874.63058
     },
     "XRP": {
-      "price": 0.7642,
-      "change24h": -0.637,
-      "volume": 1040055.36578
+      "price": 0.7718,
+      "change24h": -1.064,
+      "volume": 975042.28361
     },
     "ADA": {
-      "price": 0.12779,
-      "change24h": -0.715,
-      "volume": 87817.692869
+      "price": 0.13004,
+      "change24h": -0.092,
+      "volume": 90351.332626
     }
   }
 }
