@@ -18,8 +18,73 @@
     "trailingStopPct": 1,
     "confluenceRequired": 2
   },
-  "positions": [],
+  "positions": [
+    {
+      "id": "mxvwca6x3iy0",
+      "symbol": "BTC",
+      "direction": "BUY",
+      "entryPrice": 47209.21,
+      "quantity": 0.00629915738067054,
+      "value": 297.37824360712546,
+      "stopLoss": 46855.140925,
+      "takeProfit": 48271.417225,
+      "trailingStop": 46737.1179,
+      "highWaterMark": 47209.21,
+      "signals": [
+        "MA Trend",
+        "Volume"
+      ],
+      "confluence": 2,
+      "openedAt": 1797774199449
+    },
+    {
+      "id": "mxvwca6xzbbv",
+      "symbol": "ETH",
+      "direction": "BUY",
+      "entryPrice": 1568.32,
+      "quantity": 0.18392732114550076,
+      "value": 288.4568962989117,
+      "stopLoss": 1556.5576,
+      "takeProfit": 1603.6072,
+      "trailingStop": 1552.6368,
+      "highWaterMark": 1568.32,
+      "signals": [
+        "MA Trend",
+        "Volume"
+      ],
+      "confluence": 2,
+      "openedAt": 1797774199449
+    }
+  ],
   "tradeLog": [
+    {
+      "type": "OPEN",
+      "symbol": "ETH",
+      "direction": "BUY",
+      "price": 1568.32,
+      "quantity": 0.18392732114550076,
+      "value": 288.4568962989117,
+      "confluence": 2,
+      "signals": [
+        "MA Trend",
+        "Volume"
+      ],
+      "timestamp": 1797774199449
+    },
+    {
+      "type": "OPEN",
+      "symbol": "BTC",
+      "direction": "BUY",
+      "price": 47209.21,
+      "quantity": 0.00629915738067054,
+      "value": 297.37824360712546,
+      "confluence": 2,
+      "signals": [
+        "MA Trend",
+        "Volume"
+      ],
+      "timestamp": 1797774199449
+    },
     {
       "type": "CLOSE",
       "symbol": "BTC",
@@ -2923,47 +2988,18 @@
       "result": "LOSS",
       "duration": 21451489,
       "timestamp": 1793345094202
-    },
-    {
-      "type": "OPEN",
-      "symbol": "ETH",
-      "direction": "SELL",
-      "price": 2207.71,
-      "quantity": 0.13120224762021465,
-      "value": 289.6565140936241,
-      "confluence": 3,
-      "signals": [
-        "EMA Cross",
-        "MACD",
-        "MA Trend"
-      ],
-      "timestamp": 1793323642713
-    },
-    {
-      "type": "OPEN",
-      "symbol": "BTC",
-      "direction": "SELL",
-      "price": 77014.39,
-      "quantity": 0.0038773917833163085,
-      "value": 298.61496298311766,
-      "confluence": 2,
-      "signals": [
-        "MACD",
-        "MA Trend"
-      ],
-      "timestamp": 1793323642713
     }
   ],
   "balance": {
-    "available": 9912.608120237515,
+    "available": 9326.772980331478,
     "total": 9912.608120237515
   },
   "lastScan": {
-    "timestamp": 1797752208929,
+    "timestamp": 1797774199450,
     "scannedPairs": 6,
-    "openPositions": 0,
-    "newTrades": 0,
-    "closedTrades": 1,
+    "openPositions": 2,
+    "newTrades": 2,
+    "closedTrades": 0,
     "aiPowered": false
   },
   "stats": {
@@ -2977,34 +3013,34 @@
   },
   "prices": {
     "BTC": {
-      "price": 46454.36,
-      "change24h": -1.61,
-      "volume": 8538991.2269171
+      "price": 47209.21,
+      "change24h": -0.057,
+      "volume": 9310395.6958842
     },
     "ETH": {
-      "price": 1545.09,
-      "change24h": -1.566,
-      "volume": 2149904.31043
+      "price": 1568.32,
+      "change24h": 0.562,
+      "volume": 2286422.646031
     },
     "SOL": {
-      "price": 59.65,
-      "change24h": -0.881,
-      "volume": 682237.81174
+      "price": 61.15,
+      "change24h": 1.73,
+      "volume": 634278.45821
     },
     "BNB": {
-      "price": 450.7,
-      "change24h": -1.119,
-      "volume": 11789.2864
+      "price": 455.6,
+      "change24h": 0.088,
+      "volume": 13096.8364
     },
     "XRP": {
-      "price": 0.7816,
-      "change24h": -1.611,
-      "volume": 509476.63109
+      "price": 0.7972,
+      "change24h": 0.466,
+      "volume": 449112.92639
     },
     "ADA": {
-      "price": 0.13182,
-      "change24h": -2.536,
-      "volume": 51708.965226
+      "price": 0.13494,
+      "change24h": 0.626,
+      "volume": 29912.351577
     }
   }
 }
