@@ -28,8 +28,8 @@
       "value": 288.2598204171325,
       "stopLoss": 46028.715525,
       "takeProfit": 44658.133425,
-      "trailingStop": 45606.6409,
-      "highWaterMark": 45155.09,
+      "trailingStop": 45228.961500000005,
+      "highWaterMark": 44781.15,
       "signals": [
         "MACD",
         "MA Trend"
@@ -46,8 +46,8 @@
       "value": 288.90045891987097,
       "stopLoss": 1500.459675,
       "takeProfit": 1455.7809750000001,
-      "trailingStop": 1504.1829,
-      "highWaterMark": 1489.29,
+      "trailingStop": 1491.3963,
+      "highWaterMark": 1476.63,
       "signals": [
         "MACD",
         "MA Trend"
@@ -2991,14 +2991,14 @@
   ],
   "balance": {
     "available": 9341.114838409163,
-    "total": 9921.625377452136
+    "total": 9926.440635710707
   },
   "lastScan": {
-    "timestamp": 1797851310899,
+    "timestamp": 1797883848178,
     "scannedPairs": 6,
     "openPositions": 2,
-    "newTrades": 1,
-    "closedTrades": 1,
+    "newTrades": 0,
+    "closedTrades": 0,
     "aiPowered": false
   },
   "stats": {
@@ -3012,34 +3012,34 @@
   },
   "prices": {
     "BTC": {
-      "price": 45155.09,
-      "change24h": -2.716,
-      "volume": 16905573.8721668
+      "price": 44781.15,
+      "change24h": -4.56,
+      "volume": 15474650.0096048
     },
     "ETH": {
-      "price": 1489.29,
-      "change24h": -3.825,
-      "volume": 3060699.932163
+      "price": 1476.63,
+      "change24h": -5.19,
+      "volume": 2587966.385943
     },
     "SOL": {
-      "price": 57.89,
-      "change24h": -3.064,
-      "volume": 705280.37536
+      "price": 57.19,
+      "change24h": -5.565,
+      "volume": 801095.34547
     },
     "BNB": {
-      "price": 439.9,
-      "change24h": -2.612,
-      "volume": 16911.6678
+      "price": 438.5,
+      "change24h": -3.435,
+      "volume": 14919.2302
     },
     "XRP": {
-      "price": 0.7584,
-      "change24h": -3.03,
-      "volume": 831744.8758
+      "price": 0.7505,
+      "change24h": -4.916,
+      "volume": 701486.65611
     },
     "ADA": {
-      "price": 0.12681,
-      "change24h": -4.237,
-      "volume": 68891.769234
+      "price": 0.12506,
+      "change24h": -6.825,
+      "volume": 57689.902874
     }
   }
 }
