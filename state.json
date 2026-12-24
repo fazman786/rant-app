@@ -28,8 +28,8 @@
       "value": 297.2982895797383,
       "stopLoss": 0.7883427500000001,
       "takeProfit": 0.81217175,
-      "trailingStop": 0.786357,
-      "highWaterMark": 0.7943,
+      "trailingStop": 0.7875449999999999,
+      "highWaterMark": 0.7955,
       "signals": [
         "MACD",
         "MA Trend"
@@ -2973,14 +2973,14 @@
   ],
   "balance": {
     "available": 9612.64469641154,
-    "total": 9909.942985991278
+    "total": 9910.392133602378
   },
   "lastScan": {
-    "timestamp": 1798122204083,
+    "timestamp": 1798142552760,
     "scannedPairs": 6,
     "openPositions": 1,
-    "newTrades": 1,
-    "closedTrades": 2,
+    "newTrades": 0,
+    "closedTrades": 0,
     "aiPowered": false
   },
   "stats": {
@@ -2994,34 +2994,34 @@
   },
   "prices": {
     "BTC": {
-      "price": 48477.27,
-      "change24h": 3.549,
-      "volume": 16676967.0227826
+      "price": 48289.95,
+      "change24h": 2.393,
+      "volume": 22134497.6175657
     },
     "ETH": {
-      "price": 1568.85,
-      "change24h": 4.134,
-      "volume": 3604202.762448
+      "price": 1530.35,
+      "change24h": 0.851,
+      "volume": 4697900.226907
     },
     "SOL": {
-      "price": 60.55,
-      "change24h": 3.152,
-      "volume": 1739074.25023
+      "price": 59.69,
+      "change24h": 0.488,
+      "volume": 1755385.92026
     },
     "BNB": {
-      "price": 463.8,
-      "change24h": 3.504,
-      "volume": 32661.7094
+      "price": 457,
+      "change24h": 0.794,
+      "volume": 25603.1191
     },
     "XRP": {
-      "price": 0.7943,
-      "change24h": 4.692,
-      "volume": 1165330.61084
+      "price": 0.7955,
+      "change24h": 3.191,
+      "volume": 2270963.82216
     },
     "ADA": {
-      "price": 0.13068,
-      "change24h": 4.469,
-      "volume": 219054.069837
+      "price": 0.12801,
+      "change24h": 1.034,
+      "volume": 191610.760655
     }
   }
 }
