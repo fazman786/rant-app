@@ -20,24 +20,6 @@
   },
   "positions": [
     {
-      "id": "mybr27qqqct3",
-      "symbol": "SOL",
-      "direction": "SELL",
-      "entryPrice": 59.89,
-      "quantity": 4.946598153484555,
-      "value": 296.25176341219,
-      "stopLoss": 60.339175000000004,
-      "takeProfit": 58.542475,
-      "trailingStop": 60.3071,
-      "highWaterMark": 59.71,
-      "signals": [
-        "MACD",
-        "Volume"
-      ],
-      "confluence": 2,
-      "openedAt": 1798732790450
-    },
-    {
       "id": "mybr27qqahrh",
       "symbol": "BNB",
       "direction": "SELL",
@@ -57,6 +39,21 @@
     }
   ],
   "tradeLog": [
+    {
+      "type": "CLOSE",
+      "symbol": "SOL",
+      "direction": "SELL",
+      "entryPrice": 59.89,
+      "exitPrice": 60.47,
+      "quantity": 4.946598153484555,
+      "value": 296.25176341219,
+      "pnl": -2.8690269290210333,
+      "pnlPct": -0.9684421439305365,
+      "reason": "trailing_stop",
+      "result": "LOSS",
+      "duration": 63565120,
+      "timestamp": 1798796355570
+    },
     {
       "type": "OPEN",
       "symbol": "BNB",
@@ -2966,73 +2963,59 @@
         "MA Trend"
       ],
       "timestamp": 1794551154725
-    },
-    {
-      "type": "OPEN",
-      "symbol": "BTC",
-      "direction": "SELL",
-      "price": 68800,
-      "quantity": 0.004330839588647755,
-      "value": 297.96176369896557,
-      "confluence": 2,
-      "signals": [
-        "EMA Cross",
-        "MA Trend"
-      ],
-      "timestamp": 1794551154725
     }
   ],
   "balance": {
-    "available": 9291.442806484318,
-    "total": 9876.937523054217
+    "available": 9584.825542967486,
+    "total": 9873.486969388898
   },
   "lastScan": {
-    "timestamp": 1798769324723,
+    "timestamp": 1798796356947,
     "scannedPairs": 6,
-    "openPositions": 2,
+    "openPositions": 1,
     "newTrades": 0,
-    "closedTrades": 0,
+    "closedTrades": 1,
     "aiPowered": false
   },
   "stats": {
-    "totalTrades": 99,
+    "totalTrades": 100,
     "wins": 33,
-    "losses": 66,
-    "winRate": "33.3",
-    "totalPnL": "-57.00",
+    "losses": 67,
+    "winRate": "33.0",
+    "totalPnL": "-59.87",
     "avgWin": "11.70",
-    "avgLoss": "6.72"
+    "avgLoss": "6.66"
   },
   "prices": {
     "BTC": {
-      "price": 49255.51,
-      "change24h": -3.06,
-      "volume": 20120722.8945492
+      "price": 49544.66,
+      "change24h": -2.647,
+      "volume": 17433149.9537539
     },
     "ETH": {
-      "price": 1591.33,
-      "change24h": -3.098,
-      "volume": 2673236.468148
+      "price": 1610.65,
+      "change24h": -1.413,
+      "volume": 2135841.153284
     },
     "SOL": {
-      "price": 59.71,
-      "change24h": -2.275,
-      "volume": 1753712.10634
+      "price": 60.47,
+      "change24h": -0.083,
+      "volume": 1288701.19753
     },
     "BNB": {
-      "price": 463.6,
-      "change24h": -1.655,
-      "volume": 120348.168
+      "price": 463.1,
+      "change24h": -2.238,
+      "volume": 112284.6345
     },
     "XRP": {
-      "price": 0.7412,
-      "change24h": -3.288,
-      "volume": 768221.9034
+      "price": 0.7473,
+      "change24h": -1.58,
+      "volume": 698602.32735
     },
     "ADA": {
-      "price": 0.12389,
-      "change24h": -3.887,
-      "volume": 194198.644096
+      "price": 0.12557,
+      "change24h": -2.817,
+      "volume": 170474.530978
     }
   }
 }
